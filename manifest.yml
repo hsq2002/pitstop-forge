@@ -1,0 +1,40 @@
+app:
+  name: Pitstop App
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/1b2ad9d8-2d85-48fe-a573-169b0ecbe03d
+
+modules:
+  jira:issuePanel:
+    - key: pitstop-issue-panel
+      function: issuePanel
+      title: Pitstop Panel
+      icon: '🚀'
+
+  jira:projectPage:
+    - key: pitstop-project-page
+      function: projectPage
+      title: Pitstop Dashboard
+      icon: '📊'
+
+  jira:globalPage:
+    - key: pitstop-config
+      function: configPage
+      title: Pitstop Config
+      icon: '⚙️'
+
+  function:
+    - key: issuePanel
+      handler: index.runIssuePanel
+    - key: projectPage
+      handler: index.runProjectPage
+    - key: configPage
+      handler: index.runConfig
+    - key: automation
+      handler: index.runAutomation
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+

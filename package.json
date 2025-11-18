@@ -1,0 +1,19 @@
+{
+  "name": "pitstop-forge",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "forge tunnel",
+    "deploy": "forge deploy",
+    "install": "npm ci",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@forge/api": "^3.0.0",
+    "@forge/ui": "^2.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
